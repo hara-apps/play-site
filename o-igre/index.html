@@ -32,6 +32,8 @@
 <meta name="twitter:image" content="https://play.harma.cc/harma-seo/harma-cat.jpg">
 <meta name="twitter:image:alt" content="Рыжий кот Харма в тесной картонной коробке с подозрением смотрит на хозяина">
 <script type="application/ld+json">{"@context":"https://schema.org","@id":"https://play.harma.cc/#graph","@graph":[{"@type":"WebSite","@id":"https://play.harma.cc/#site","name":"HARMA CAT","alternateName":"Харма, иди сюда!","url":"https://play.harma.cc/","inLanguage":"ru","author":{"@id":"https://play.harma.cc/#rencrypta"}},{"@type":"Person","@id":"https://play.harma.cc/#rencrypta","name":"Rencrypta","url":"https://x.com/rencrypta","sameAs":["https://www.threads.com/@rencrypta","https://www.instagram.com/rencrypta/","https://www.tiktok.com/@rencrypta","https://t.me/harecrypta"]},{"@type":"VideoGame","@id":"https://play.harma.cc/#game","name":"Харма, иди сюда!","alternateName":"HARMA CAT","url":"https://play.harma.cc/","image":"https://play.harma.cc/harma-seo/harma-cat.jpg","inLanguage":"ru","genre":["Симулятор кота","Комедия"],"gamePlatform":"Web browser","applicationCategory":"GameApplication","author":{"@id":"https://play.harma.cc/#rencrypta"},"description":"Симулятор кота на русском в разработке. Харма прячется от хозяина с таблеткой, будит его на рассвете и срывает видеозвонок.","creativeWorkStatus":"В разработке"},{"@type":"WebPage","@id":"https://play.harma.cc/o-igre/#page","url":"https://play.harma.cc/o-igre/","name":"Как играть за кота в «Харма, иди сюда!» — HARMA CAT","description":"Как спрятаться от хозяина с таблеткой, разбудить его в 04:57 и попасть в кадр на созвоне. Три задания и свой питомец в игре «Харма, иди сюда!».","inLanguage":"ru","isPartOf":{"@id":"https://play.harma.cc/#site"},"author":{"@id":"https://play.harma.cc/#rencrypta"},"primaryImageOfPage":{"@type":"ImageObject","url":"https://play.harma.cc/harma-seo/harma-cat.jpg","width":1200,"height":630},"about":{"@id":"https://play.harma.cc/#game"}}]}</script>
+<link rel="stylesheet" href="/announcement/consent.css">
+<script defer src="/announcement/visits.js"></script>
 </head>
 <body class="guide">
 <header class="mast"><a class="brand" href="/"><img src="/harma-seo/cat.svg" width="40" height="40" alt="">HARMA CAT</a><harma-cat-menu></harma-cat-menu></header>
@@ -39,6 +41,15 @@
   <a class="detail" href="/">← К афише</a>
   <h1>Харма, иди сюда!</h1>
   <p class="intro">В комнате послышался знакомый хруст. Кот уже под диваном. Хозяин ещё только достаёт таблетку.</p>
+    <aside id="play-consent" aria-label="Статистика посещений" hidden>
+      <div class="pc-copy">Разрешить Яндекс Метрике использовать cookies для статистики посещений и переходов?
+        <details><summary>Подробнее</summary>
+          <div>Это поможет понять, откуда приходят гости и какие разделы они открывают. При согласии Яндекс получит адрес страницы, источник перехода, сведения о браузере и устройстве, IP-адрес и события нажатий на ссылки анонса. Вебвизор выключен. Без статистики сайт работает так же.</div>
+          <div>Выбор хранится в этом браузере. Изменить его можно внизу страницы в разделе «Статистика». <a href="https://yandex.ru/legal/confidential/" rel="noopener noreferrer" target="_blank">Политика Яндекса</a> · <a href="https://www.threads.com/@rencrypta" rel="noopener noreferrer" target="_blank">Связаться с автором</a></div>
+        </details>
+      </div>
+      <div class="pc-choice"><button type="button" id="pc-yes">Разрешить</button><button type="button" id="pc-no">Без статистики</button></div>
+    </aside>
   <p>Мы делаем свою русскоязычную игру про кошачьи прятки. Играть можно будет на <a href="/">play.harma.cc</a> в браузере телефона или компьютера, без установки. Дату выхода объявим в <a href="https://t.me/harecrypta">Telegram</a>.</p>
   <img alt="Харма следит за тапками хозяина из-под дивана" src="/announcement/divan.webp" width="1536" height="1024">
   <h2>Как улизнуть от таблетки?</h2>
@@ -52,5 +63,5 @@
   <p>Расскажи <a href="https://www.threads.com/@rencrypta/post/DhVa7C_CGar">в обсуждении в Threads</a> или <a href="https://t.me/harecrypta_chat">в общем чате</a>. Идею для следующей миссии можно <a href="https://t.me/harecrypta_digest_bot">отправить Гробовщику</a>.</p>
   <a class="primary" href="/">Вернуться к Харме <span aria-hidden="true">→</span></a>
 </main>
-<footer><span>HARMA CAT &nbsp;·&nbsp; <a href="https://www.threads.com/@rencrypta">@rencrypta</a></span><nav aria-label="Ещё игры"><a href="https://drift.harma.cc/ru/">DRIFT</a><a href="https://snow.harma.cc/ru/">SNOW</a></nav></footer>
+<footer><span>HARMA CAT &nbsp;·&nbsp; <a href="https://www.threads.com/@rencrypta">@rencrypta</a></span><nav aria-label="Ещё игры"><a href="https://drift.harma.cc/ru/">DRIFT</a><a href="https://snow.harma.cc/ru/">SNOW</a></nav><div id="pc-prefs" hidden><button type="button" id="pc-settings" aria-controls="play-consent">Статистика</button><span id="pc-state" role="status"></span></div></footer>
 </body></html>

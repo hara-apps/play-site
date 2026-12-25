@@ -1,0 +1,18 @@
+#play-consent[hidden],#pc-prefs[hidden]{display:none}
+#play-consent{font:400 14px/1.36 Round,system-ui,sans-serif;max-width:36em;margin-top:1.15em;padding:13px 15px 11px;background:#102e29ed;color:#fff4d9;border:1px solid #fff4d938;border-radius:20px;overflow-wrap:anywhere}
+#play-consent details:not([open]){display:inline}
+#play-consent summary{display:inline-block;text-decoration:underline;text-underline-offset:3px;cursor:pointer;color:#ffcf80;font-weight:700;list-style:none;padding-block:2px}
+#play-consent summary::-webkit-details-marker{display:none}
+#play-consent details div{margin-top:.65em}
+#play-consent a{color:inherit;text-decoration:underline}
+#play-consent button,#pc-settings{font:700 14px/1.2 Round,system-ui,sans-serif;background:transparent;color:inherit;cursor:pointer;min-height:44px;touch-action:manipulation}
+#play-consent .pc-choice{display:flex;flex-wrap:wrap;gap:8px;margin-top:9px}
+#play-consent button{border:1px solid #ffe6bd88;border-radius:28px;padding:8px 14px}
+#pc-prefs{font-weight:400;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+#pc-state{font-size:14px;color:#e3ddc9}
+#pc-settings{border:0;text-decoration:underline;text-underline-offset:4px;padding:0}
+#pc-settings:hover{color:#ffcb78}
+#play-consent button:hover,#play-consent button:focus-visible{color:#122b25;background:#fff2d6}
+#play-consent :focus-visible,#pc-settings:focus-visible{outline:2px solid #ffd47c;outline-offset:3px}
+#pc-prefs #play-consent{flex-basis:100%;margin:0 0 6px}
+@media(max-width:375px),(max-height:580px){#play-consent{font-size:13px;padding:11px 12px}#play-consent button{font-size:13px;padding-inline:11px}}
